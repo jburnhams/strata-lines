@@ -295,8 +295,8 @@ While currently not implemented, the architecture supports:
 - Node.js 18.x - deprecated, removed from CI
 
 **CI/CD**:
-- Tests run on Node.js 20.x and 22.x
-- GitHub Actions workflow in `.github/workflows/node.js.yml`
+- Tests run on Node.js 26
+- GitHub Actions workflow in `.github/workflows/ci.yml`
 
 ---
 

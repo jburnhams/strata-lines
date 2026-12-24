@@ -62,7 +62,7 @@ The CI pipeline:
 1. Installs dependencies
 2. Builds the project
 3. Runs tests with coverage
-4. Uploads coverage report (Node 24.x only)
+4. Runs the integration tests
 
 ## Writing Tests
 
