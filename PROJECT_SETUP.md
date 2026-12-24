@@ -86,7 +86,7 @@ npm run build
 ### Node.js Version
 - **Minimum**: Node.js 20.x
 - **Recommended**: Node.js 20.x or 22.x
-- **CI/CD**: Tests run on both 20.x and 22.x
+- **CI/CD**: Tests run on 26.x
 
 ## Project Structure
 
@@ -94,7 +94,7 @@ npm run build
 strata-lines/
 ├── .github/
 │   └── workflows/
-│       └── node.js.yml          # CI/CD pipeline configuration
+│       └── ci.yml          # CI/CD pipeline configuration
 ├── components/                   # React UI components
 │   ├── ControlsPanel.tsx        # Track management controls
 │   ├── MapComponent.tsx         # Main map display component
@@ -350,7 +350,7 @@ bucket = "./dist"
 
 ### CI/CD Pipeline
 
-**File**: `.github/workflows/node.js.yml`
+**File**: `.github/workflows/ci.yml`
 
 **Triggers**:
 - Push to `main` branch
@@ -358,10 +358,10 @@ bucket = "./dist"
 
 **Jobs**:
 1. Checkout code
-2. Setup Node.js (20.x and 22.x matrix)
+2. Setup Node.js 26
 3. Install dependencies (`npm ci`)
 4. Build (`npm run build`)
-5. Run tests (`npm test`)
+5. Run unit tests with coverage, then integration tests
 
 **Status**: All tests must pass before merge
 

@@ -56,13 +56,13 @@ Coverage reports are generated in:
 Tests run automatically in GitHub Actions on:
 - Push to `main` branch
 - Pull requests to `main` branch
-- Node.js versions: 20.x, 22.x, 24.x
+- Node.js version: 26.x
 
 The CI pipeline:
 1. Installs dependencies
 2. Builds the project
 3. Runs tests with coverage
-4. Uploads coverage report (Node 24.x only)
+4. Runs the integration tests
 
 ## Writing Tests
 

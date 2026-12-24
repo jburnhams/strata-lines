@@ -164,9 +164,7 @@ Coverage focuses on `src/services/**` excluding database layer.
 
 ### CI/CD
 
-**Unit Tests**: Run on Node 20.x, 22.x, 24.x, 25.x via GitHub Actions
-
-**Integration Tests**: Node 25.x only in separate workflow for resource-intensive canvas operations
+Unit and integration tests run one after the other in a single job on Node 26 (`.github/workflows/ci.yml`).
 
 ## Domain-Specific Concepts
 
