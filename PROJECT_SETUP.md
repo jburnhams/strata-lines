@@ -86,7 +86,7 @@ npm run build
 ### Node.js Version
 - **Minimum**: Node.js 20.x
 - **Recommended**: Node.js 20.x or 22.x
-- **CI/CD**: Tests run on both 20.x and 22.x
+- **CI/CD**: Tests run on 26.x
 
 ## Project Structure
 
