@@ -24,7 +24,7 @@
     "@garmin/fitsdk": "^21.223.0",
     "@we-gold/gpxjs": "^1.2.1",
     "html2canvas": "^1.4.1",
-    "image-stitch": "1.1.53",
+    "image-stitch": "1.3.0",
     "jszip": "^3.10.2",
     "leaflet": "^1.9.4",
     "pako": "^2.1.0",
