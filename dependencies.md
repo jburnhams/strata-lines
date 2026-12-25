@@ -290,9 +290,7 @@ While currently not implemented, the architecture supports:
 ### Node.js Support
 
 **Development**:
-- Node.js 20.x (LTS) - recommended
-- Node.js 22.x - tested and supported
-- Node.js 18.x - deprecated, removed from CI
+- Node.js 26 - the only version tested in CI, and the minimum
 
 **CI/CD**:
 - Tests run on Node.js 26
