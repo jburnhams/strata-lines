@@ -41,7 +41,7 @@ StrataLines uses a modern build-first architecture:
 ## Quick Start
 
 ### Prerequisites
-- Node.js 20+ (or 22.x)
+- Node.js 26+
 - npm or yarn
 
 ### Installation

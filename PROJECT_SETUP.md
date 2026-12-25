@@ -84,8 +84,8 @@ npm run build
 - **TypeScript compiler**: Type checking and compilation
 
 ### Node.js Version
-- **Minimum**: Node.js 20.x
-- **Recommended**: Node.js 20.x or 22.x
+- **Minimum**: Node.js 26
+- **Recommended**: Node.js 26
 - **CI/CD**: Tests run on 26.x
 
 ## Project Structure
@@ -344,7 +344,7 @@ bucket = "./dist"
 2. Deploy: `wrangler pages publish dist/` or use Cloudflare Pages Git integration
 
 **Environment**:
-- Node.js 20+ required
+- Node.js 26+ required
 - Build command: `npm run build`
 - Build output: `dist`
 
@@ -433,7 +433,7 @@ The project may show npm deprecation warnings from transitive dependencies (e.g.
 ### Performance Issues
 
 If development server is slow:
-1. Check Node.js version (20.x or 22.x recommended)
+1. Check Node.js version (26 or later)
 2. Clear Vite cache: `rm -rf node_modules/.vite`
 3. Restart dev server
 
